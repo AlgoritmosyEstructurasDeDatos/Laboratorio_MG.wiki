@@ -1,5 +1,3 @@
-# Uso básico de GIT
-
 Git es un sistema de control de versiones. Permite mantener sincronizado el contenido de nuestro repositorio local (ubicado en nuestro computador) y un repositorio remoto (en nuestro caso, alojado en github)
 
 *Github es una red social de código el cual utiliza Git.*
